@@ -3,7 +3,7 @@ export interface InvoiceContent {
   unitPrice: number;
   quantity: number;
   discount: number;
-  totalPriceInBulgarianLev: number;
+  totalPriceInEuro: number;
 }
 
 export interface Company {
